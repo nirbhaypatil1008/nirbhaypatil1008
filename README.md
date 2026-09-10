@@ -4,12 +4,12 @@
 
 I'm passionate about building scalable applications, solving real-world problems, and continuously learning new technologies. I enjoy working across the software development lifecycle, from designing user-friendly interfaces to developing robust backend systems. 
 
-## 🚀 About Me
+##  About Me
 
-- 💻 Passionate about Software Development
-- 🌱 Currently learning and exploring new technologies
-- 🎯 Focused on writing clean, maintainable, and efficient code
-- ⚡ Always curious about how things work under the hood
+-  Passionate about Software Development
+-  Currently learning and exploring new technologies
+-  Focused on writing clean, maintainable, and efficient code
+-  Always curious about how things work under the hood
 
 ## 🛠️ Tech Stack
 
